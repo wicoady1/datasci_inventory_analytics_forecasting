@@ -1,0 +1,3 @@
+preanalysis_script/*.png
+__pycache__
+dataset/sales_data_encoded.csv
